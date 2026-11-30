@@ -1,1 +1,0 @@
-git log --since="2025-xx-xx" --pretty=format:"%ad %s%n%b" --date=iso
